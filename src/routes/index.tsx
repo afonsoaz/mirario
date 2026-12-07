@@ -343,15 +343,15 @@ function Index() {
             </p>
           </div>
 
-          <div className="grid gap-10 md:grid-cols-2 md:gap-7 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-2 md:gap-7 lg:grid-cols-4 lg:gap-10">
             {highlights.map((item, index) => (
               <article key={item.title} className={index % 2 === 1 ? "md:translate-y-8" : ""}>
                 <div className="overflow-hidden border border-border bg-secondary">
-                  <img className="aspect-[3/4] w-full object-cover transition-transform duration-700 hover:scale-[1.025]" src={item.image} alt={item.alt} />
+                  <img className="aspect-[4/5] w-full object-cover transition-transform duration-700 hover:scale-[1.025] md:aspect-[3/4]" src={item.image} alt={item.alt} />
                 </div>
-                <p className="mt-5 text-[10px] font-semibold uppercase text-accent">{item.eyebrow}</p>
-                <h3 className="mt-1 font-display text-3xl italic text-primary">{item.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-muted-foreground">{item.text}</p>
+                <p className="mt-3 text-[9px] font-semibold uppercase text-accent md:mt-5 md:text-[10px]">{item.eyebrow}</p>
+                <h3 className="mt-1 font-display text-lg italic leading-tight text-primary md:text-3xl">{item.title}</h3>
+                <p className="mt-1.5 text-xs leading-5 text-muted-foreground md:mt-2 md:text-sm md:leading-6">{item.text}</p>
               </article>
             ))}
           </div>

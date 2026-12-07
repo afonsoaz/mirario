@@ -379,19 +379,30 @@ function Index() {
                 </aside>
               </div>
 
-              <div className="divide-y divide-border border-y border-border">
-                {menuSections.map((section) => (
-                  <div key={section.title} className="grid gap-6 py-8 sm:grid-cols-[9rem_1fr] md:py-10">
-                    <h3 className="font-display text-3xl italic text-primary">{section.title}</h3>
-                    <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
-                      {section.items.map((item) => (
-                        <li key={item} className="border-b border-border/70 pb-4 text-sm leading-6 text-foreground">{item}</li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-                <div className="py-7 text-sm leading-6 text-muted-foreground">
-                  Consulte-nos sobre acompanhamentos, disponibilidade e preços do dia.
+              <div className="menu-paper">
+                <div className="menu-paper-frame">
+                  <p className="menu-paper-eyebrow">Restaurante Mira Rio · Rebordões, Santo Tirso</p>
+                  <p className="menu-paper-title">Cardápio</p>
+                  <p className="menu-paper-sub">Cozinha regional caseira, saída do forno a lenha</p>
+
+                  <div className="menu-paper-rule" aria-hidden="true" />
+
+                  {menuSections.map((section) => (
+                    <div key={section.title} className="mt-7 first:mt-0">
+                      <h3 className="menu-paper-section">{section.title}</h3>
+                      <ul className="mt-4 grid gap-3">
+                        {section.items.map((item) => (
+                          <li key={item} className="menu-paper-item">{item}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+
+                  <div className="menu-paper-rule" aria-hidden="true" />
+
+                  <p className="menu-paper-note">
+                    Consulte-nos sobre acompanhamentos, disponibilidade e preços do dia.
+                  </p>
                 </div>
               </div>
             </div>

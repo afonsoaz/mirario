@@ -61,6 +61,9 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-paper: var(--paper);
+  --color-paper-foreground: var(--paper-foreground);
+  --color-paper-edge: var(--paper-edge);
 }
 
 :root {
@@ -79,6 +82,9 @@
   --muted-foreground: oklch(0.48 0.025 55);
   --accent: oklch(0.47 0.09 50);
   --accent-foreground: oklch(0.99 0.003 90);
+  --paper: oklch(0.972 0.014 85);
+  --paper-foreground: oklch(0.28 0.028 55);
+  --paper-edge: oklch(0.85 0.035 82);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.82 0.035 90);
@@ -114,6 +120,9 @@
   --muted-foreground: oklch(0.704 0.04 256.788);
   --accent: oklch(0.279 0.041 260.031);
   --accent-foreground: oklch(0.984 0.003 247.858);
+  --paper: oklch(0.24 0.03 258);
+  --paper-foreground: oklch(0.93 0.01 90);
+  --paper-edge: oklch(0.42 0.04 258);
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(1 0 0 / 10%);
@@ -361,6 +370,112 @@
   & li { margin-top: 0.5rem; }
   & a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
   & a:focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
+}
+
+/*
+ * "Folha de cardápio": uma folha de papel pousada sobre a mesa,
+ * com textura discreta, fio duplo e texto centrado como num menu impresso.
+ */
+@utility menu-paper {
+  position: relative;
+  padding: 1.25rem;
+  background-color: var(--paper);
+  background-image:
+    repeating-linear-gradient(90deg, color-mix(in oklab, var(--paper-edge) 7%, transparent) 0 1px, transparent 1px 7px),
+    radial-gradient(120% 80% at 50% 0%, color-mix(in oklab, var(--paper-foreground) 4%, transparent), transparent 65%),
+    radial-gradient(90% 60% at 100% 100%, color-mix(in oklab, var(--paper-edge) 22%, transparent), transparent 70%);
+  border: 1px solid color-mix(in oklab, var(--paper-edge) 85%, transparent);
+  box-shadow: 0 28px 55px -38px color-mix(in oklab, var(--foreground) 55%, transparent);
+  transform: rotate(-0.4deg);
+}
+
+@utility menu-paper-frame {
+  padding: 2rem 1.25rem;
+  border: 1px solid color-mix(in oklab, var(--primary) 18%, transparent);
+  outline: 1px solid color-mix(in oklab, var(--primary) 9%, transparent);
+  outline-offset: 5px;
+}
+
+@utility menu-paper-eyebrow {
+  color: var(--accent);
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+@utility menu-paper-title {
+  margin-top: 0.75rem;
+  color: var(--primary);
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 3.75rem);
+  font-style: italic;
+  line-height: 1;
+  text-align: center;
+}
+
+@utility menu-paper-sub {
+  margin-top: 0.75rem;
+  color: var(--muted-foreground);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-style: italic;
+  text-align: center;
+}
+
+@utility menu-paper-rule {
+  position: relative;
+  height: 1px;
+  margin: 1.75rem auto;
+  background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--primary) 28%, transparent) 25% 75%, transparent);
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 7px;
+    height: 7px;
+    background: var(--paper);
+    border: 1px solid color-mix(in oklab, var(--primary) 35%, transparent);
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+}
+
+@utility menu-paper-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  color: var(--accent);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  &::before,
+  &::after {
+    content: "";
+    width: 2.25rem;
+    height: 1px;
+    background: color-mix(in oklab, var(--primary) 22%, transparent);
+  }
+}
+
+@utility menu-paper-item {
+  color: var(--paper-foreground);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+@utility menu-paper-note {
+  margin-top: 1.5rem;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+  font-style: italic;
+  line-height: 1.6;
+  text-align: center;
 }
 
 @media (prefers-reduced-motion: reduce) {

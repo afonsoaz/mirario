@@ -2,10 +2,11 @@ import { useEffect, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalLinks } from "@/components/LegalPage";
 import fernandaLine from "../assets/dona-fernanda-line.png";
-import peixePhoto from "../assets/peixe-grelhado-toalha.jpg";
-import assadoPhoto from "../assets/assado-da-casa-toalha.jpg";
-import salaAsset from "../assets/sala-mira-rio.jpg.asset.json";
-import rioAve from "../assets/rio-ave.jpg.asset.json";
+import mesaPortuguesaAsset from "../assets/mesa-portuguesa-mira-rio.jpg.asset.json";
+import pratosTradicionaisAsset from "../assets/pratos-tradicionais-mira-rio.jpg.asset.json";
+import leiteCremeAsset from "../assets/leite-creme-queimado.jpg.asset.json";
+import rabanadasAsset from "../assets/rabanadas-mira-rio.jpg.asset.json";
+import salaRestauranteAsset from "../assets/sala-restaurante-mira-rio.jpg.asset.json";
 
 
 export const Route = createFileRoute("/")({
@@ -92,32 +93,39 @@ export const Route = createFileRoute("/")({
 
 const details = [
   ["Morada", "Av. João Paulo II, 400\nRebordões, Santo Tirso"],
-  ["A nossa cozinha", "Tradicional portuguesa\nFeita todos os dias"],
+  ["A nossa cozinha", "Tradicional portuguesa\nForno a lenha"],
   ["Ao almoço", "Terça a domingo\n12:00 — 15:00"],
   ["À sua espera", "Estacionamento · Takeaway\nVisa · Mastercard · Multibanco"],
 ];
 
 const highlights = [
   {
-    image: peixePhoto,
-    alt: "Peixe grelhado com batata cozida e legumes",
-    eyebrow: "Sabores do mar",
-    title: "Peixe no ponto",
-    text: "Preparado com simplicidade para deixar falar a qualidade de cada ingrediente.",
+    image: mesaPortuguesaAsset.url,
+    alt: "Mesa posta com assado, arroz, legumes e salada no Restaurante Mira Rio",
+    eyebrow: "Cozinha de família",
+    title: "Feito para partilhar",
+    text: "Pratos generosos que chegam à mesa para provar, partilhar e repetir.",
   },
   {
-    image: assadoPhoto,
-    alt: "Assado tradicional com batatas douradas",
+    image: leiteCremeAsset.url,
+    alt: "Leite-creme queimado servido num prato de loiça azul e branca",
+    eyebrow: "Doçaria caseira",
+    title: "Leite-creme queimado",
+    text: "Cremoso, com uma cobertura dourada e caramelizada no ponto certo.",
+  },
+  {
+    image: pratosTradicionaisAsset.url,
+    alt: "Travessas tradicionais com carne, grelos e batatas",
+    eyebrow: "Da cozinha para a mesa",
+    title: "O sabor de sempre",
+    text: "Carne, grelos e batatas servidos sem artifícios, como em casa.",
+  },
+  {
+    image: rabanadasAsset.url,
+    alt: "Rabanadas douradas polvilhadas com açúcar e canela",
     eyebrow: "Receitas de família",
-    title: "Assados da casa",
-    text: "O sabor dos almoços demorados, servido à mesa como sempre foi.",
-  },
-  {
-    image: salaAsset.url,
-    alt: "Sala de refeições do Restaurante Mira Rio",
-    eyebrow: "A nossa casa",
-    title: "Mesa posta",
-    text: "Uma sala luminosa e familiar, pronta para receber a sua família.",
+    title: "Rabanadas",
+    text: "Douradas por fora, macias por dentro, com o sabor familiar das festas.",
   },
 ];
 
@@ -138,6 +146,8 @@ const menuSections = [
       "Rojões à moda do Minho",
       "Lombinhos de porco grelhados",
       "Lombo de porco assado no forno",
+      "Cabrito assado no forno a lenha com batata assada e legumes",
+      "Vitela assada no forno com batata assada e legumes",
     ],
   },
 ];
@@ -333,9 +343,9 @@ function Index() {
             </p>
           </div>
 
-          <div className="grid gap-10 md:grid-cols-3 md:gap-7">
+          <div className="grid gap-10 md:grid-cols-2 md:gap-7 lg:grid-cols-4">
             {highlights.map((item, index) => (
-              <article key={item.title} className={index === 1 ? "md:translate-y-8" : ""}>
+              <article key={item.title} className={index % 2 === 1 ? "md:translate-y-8" : ""}>
                 <div className="overflow-hidden border border-border bg-secondary">
                   <img className="aspect-[3/4] w-full object-cover transition-transform duration-700 hover:scale-[1.025]" src={item.image} alt={item.alt} />
                 </div>
@@ -354,7 +364,7 @@ function Index() {
                 <p className="mb-3 text-xs font-semibold uppercase text-accent">À escolha da casa</p>
                 <h2 id="cardapio-title" className="font-display text-5xl italic text-primary md:text-6xl">O nosso cardápio</h2>
                 <p className="mt-5 max-w-md leading-7 text-muted-foreground">
-                  Pratos portugueses de conforto, preparados com o tempo e o cuidado de sempre. A seleção pode variar conforme o mercado e a época.
+                  Pratos portugueses de conforto, com o sabor inconfundível do nosso forno a lenha. Preparados com o tempo e o cuidado de sempre, numa seleção que pode variar conforme o mercado e a época.
                 </p>
 
                 <aside className="daily-special mt-10" aria-label="Informação sobre o prato do dia">
@@ -437,8 +447,8 @@ function Index() {
         <section className="azulejo-band pt-8 pb-20 md:pt-16 md:pb-28">
           <figure className="w-screen relative left-1/2 right-1/2 ml-[-50vw] mr-[-50vw]">
             <img
-              src={rioAve.url}
-              alt="Vista do Rio Ave a partir do Restaurante Mira Rio, em Rebordões, Santo Tirso"
+              src={salaRestauranteAsset.url}
+              alt="Sala luminosa do Restaurante Mira Rio, com mesas de toalha branca, madeira e azulejos tradicionais"
               className="h-[40vh] w-full object-cover md:h-[55vh]"
               loading="lazy"
             />

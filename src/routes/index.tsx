@@ -359,7 +359,7 @@ function Index() {
 
         <section id="cardapio" className="border-y border-border bg-secondary/40 py-20 md:py-28" aria-labelledby="cardapio-title">
           <div className="mx-auto max-w-7xl px-5 md:px-8">
-            <div className="grid gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20">
+            <div className="grid items-start gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20">
               <div>
                 <p className="mb-3 text-xs font-semibold uppercase text-accent">À escolha da casa</p>
                 <h2 id="cardapio-title" className="font-display text-5xl italic text-primary md:text-6xl">O nosso cardápio</h2>
@@ -384,16 +384,16 @@ function Index() {
                   <p className="menu-paper-eyebrow">Restaurante Mira Rio · Rebordões, Santo Tirso</p>
                   <p className="menu-paper-title">Cardápio</p>
                   <p className="menu-paper-sub">Cozinha regional caseira, saída do forno a lenha</p>
-                  <p className="mt-3 text-center text-xs italic leading-5 text-muted-foreground">
+                  <p className="mt-2 text-center text-[0.7rem] italic leading-4 text-muted-foreground">
                     Seleção não exaustiva — nem todos os pratos estão disponíveis em todos os dias.
                   </p>
 
                   <div className="menu-paper-rule" aria-hidden="true" />
 
                   {menuSections.map((section) => (
-                    <div key={section.title} className="mt-6 first:mt-0">
+                    <div key={section.title} className="mt-3 first:mt-0">
                       <h3 className="menu-paper-section">{section.title}</h3>
-                      <ul className="mt-4 grid gap-3">
+                      <ul className="mt-2 grid gap-1">
                         {section.items.map((item) => (
                           <li key={item} className="menu-paper-item">{item}</li>
                         ))}

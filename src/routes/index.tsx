@@ -359,27 +359,17 @@ function Index() {
 
         <section id="cardapio" className="border-y border-border bg-secondary/40 py-20 md:py-28" aria-labelledby="cardapio-title">
           <div className="mx-auto max-w-7xl px-5 md:px-8">
-            <div className="grid items-start gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20">
-              <div>
+            <div className="grid items-start gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:grid-rows-[auto_auto] lg:gap-x-20 lg:gap-y-10">
+              <div className="lg:col-start-1 lg:row-start-1">
                 <p className="mb-3 text-xs font-semibold uppercase text-accent">À escolha da casa</p>
                 <h2 id="cardapio-title" className="font-display text-5xl italic text-primary md:text-6xl">O nosso cardápio</h2>
                 <p className="mt-5 max-w-md leading-7 text-muted-foreground">
                   Pratos portugueses de conforto, com o sabor inconfundível do nosso forno a lenha. Preparados com o tempo e o cuidado de sempre, numa seleção que pode variar conforme o mercado e a época.
                 </p>
 
-                <aside className="daily-special mt-10" aria-label="Informação sobre o prato do dia">
-                  <p className="text-[11px] font-semibold uppercase text-primary-foreground/90">De terça a sexta · ao almoço</p>
-                  <h3 className="mt-3 font-display text-4xl italic text-primary-foreground">Prato do dia</h3>
-                  <p className="mt-3 max-w-sm text-sm leading-6 text-primary-foreground/90">
-                    Uma sugestão caseira diferente, escolhida diariamente pela cozinha. À segunda-feira estamos encerrados.
-                  </p>
-                  <a className="mt-6 inline-flex min-h-11 items-center font-semibold text-primary-foreground underline decoration-accent underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-foreground" href="tel:+351252853492">
-                    Ligue para saber o prato de hoje
-                  </a>
-                </aside>
               </div>
 
-              <div className="menu-paper">
+              <div className="menu-paper lg:col-start-2 lg:row-start-1 lg:row-span-2">
                 <div className="menu-paper-frame">
                   <p className="menu-paper-eyebrow">Restaurante Mira Rio · Rebordões, Santo Tirso</p>
                   <p className="menu-paper-title">Cardápio</p>
@@ -405,6 +395,17 @@ function Index() {
                   </p>
                 </div>
               </div>
+
+              <aside className="daily-special lg:col-start-1 lg:row-start-2" aria-label="Informação sobre o prato do dia">
+                <p className="text-[11px] font-semibold uppercase text-primary-foreground/90">De terça a sexta · ao almoço</p>
+                <h3 className="mt-3 font-display text-4xl italic text-primary-foreground">Prato do dia</h3>
+                <p className="mt-3 max-w-sm text-sm leading-6 text-primary-foreground/90">
+                  Uma sugestão caseira diferente, escolhida diariamente pela cozinha. À segunda-feira estamos encerrados.
+                </p>
+                <a className="mt-6 inline-flex min-h-11 items-center font-semibold text-primary-foreground underline decoration-accent underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-foreground" href="tel:+351252853492">
+                  Ligue para saber o prato de hoje
+                </a>
+              </aside>
             </div>
           </div>
         </section>

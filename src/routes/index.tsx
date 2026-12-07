@@ -384,11 +384,14 @@ function Index() {
                   <p className="menu-paper-eyebrow">Restaurante Mira Rio · Rebordões, Santo Tirso</p>
                   <p className="menu-paper-title">Cardápio</p>
                   <p className="menu-paper-sub">Cozinha regional caseira, saída do forno a lenha</p>
+                  <p className="mt-3 text-center text-xs italic leading-5 text-muted-foreground">
+                    Seleção não exaustiva — nem todos os pratos estão disponíveis em todos os dias.
+                  </p>
 
                   <div className="menu-paper-rule" aria-hidden="true" />
 
                   {menuSections.map((section) => (
-                    <div key={section.title} className="mt-7 first:mt-0">
+                    <div key={section.title} className="mt-6 first:mt-0">
                       <h3 className="menu-paper-section">{section.title}</h3>
                       <ul className="mt-4 grid gap-3">
                         {section.items.map((item) => (
@@ -401,7 +404,7 @@ function Index() {
                   <div className="menu-paper-rule" aria-hidden="true" />
 
                   <p className="menu-paper-note">
-                    Consulte-nos sobre acompanhamentos, disponibilidade e preços do dia.
+                    Esta lista não é exaustiva e a nossa cozinha muda com o mercado e a época, por isso nem todos os pratos estão disponíveis em todos os dias. Consulte-nos sobre acompanhamentos, disponibilidade e preços do dia.
                   </p>
                 </div>
               </div>

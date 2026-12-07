@@ -388,9 +388,9 @@ function Index() {
                   <div className="menu-paper-rule" aria-hidden="true" />
 
                   {menuSections.map((section) => (
-                    <div key={section.title} className="mt-3 first:mt-0">
+                    <div key={section.title} className="mt-3.5 first:mt-0">
                       <h3 className="menu-paper-section">{section.title}</h3>
-                      <ul className="mt-2 grid gap-1">
+                      <ul className="mt-2 grid gap-2">
                         {section.items.map((item) => (
                           <li key={item} className="menu-paper-item">{item}</li>
                         ))}

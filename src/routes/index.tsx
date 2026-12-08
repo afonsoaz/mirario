@@ -288,12 +288,11 @@ function Index() {
           <div className="relative z-10 self-center pb-12 lg:pb-10">
             <p className="mb-4 text-xs font-semibold uppercase text-accent">DESDE FEVEREIRO DE 1985</p>
             <h1 className="max-w-[58%] font-display text-4xl leading-[1.08] text-primary sm:text-5xl lg:max-w-2xl lg:text-7xl">
-              <span className="sr-only">Restaurante Mira Rio — </span><span className="whitespace-nowrap">A alma da cozinha,</span><br />pelas mãos de <em className="mt-2 block text-[1.2em] font-normal leading-[0.92]">D. Fernanda</em>
+              <span className="sr-only">Restaurante Mira Rio — </span><span className="whitespace-nowrap">A alma da cozinha,</span><br />pelas mãos da <em className="mt-2 block text-[1.2em] font-normal leading-[0.92]">D. Fernanda</em>
             </h1>
             <div className="relative">
               <p className="mt-8 max-w-lg text-base leading-7 text-foreground md:text-muted-foreground">
-                {'\n\n'}No Restaurante Mira Rio, cozinha-se como em casa.
-                D. Fernanda prepara cada refeição com o mesmo cuidado com que alimenta os filhos e os netos, que continuam a sentar-se aqui à mesa quase todos os dias.
+                No Restaurante Mira Rio, cozinha-se como em casa. A D. Fernanda prepara cada refeição com o mesmo cuidado com que alimenta os filhos e os netos, que continuam a sentar-se aqui à mesa quase todos os dias.
               </p>
               <p className="mt-6 max-w-lg border-l-2 border-accent pl-5 font-display text-2xl italic leading-snug text-foreground">
                 “Dou aos meus clientes aquilo que dou aos meus filhos.”

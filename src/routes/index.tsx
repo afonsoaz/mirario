@@ -472,7 +472,7 @@ function Index() {
               Uma casa onde a qualidade se prova primeiro à mesa da família.
             </h2>
             <p className="mx-auto mt-6 max-w-2xl leading-7 text-muted-foreground">
-              É esta confiança simples que guia o Restaurante Mira Rio há mais de três décadas: receber cada pessoa com pratos locais verdadeiros e a generosidade do Norte, à vista do Rio Ave.
+              É esta confiança simples que guia o Restaurante Mira Rio há mais de quatro décadas: receber cada pessoa com pratos locais verdadeiros e a generosidade do Norte, à vista do Rio Ave.
             </p>
           </div>
         </section>
